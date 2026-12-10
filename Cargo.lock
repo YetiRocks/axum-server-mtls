@@ -161,7 +161,7 @@ dependencies = [
 
 [[package]]
 name = "axum-server-mtls"
-version = "0.1.193"
+version = "0.1.194"
 dependencies = [
  "axum",
  "axum-server",
